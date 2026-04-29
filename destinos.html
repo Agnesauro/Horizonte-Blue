@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizonte Blue</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <h1 id="horizonte">Horizonte Blue</h1>
+        </div>
+       <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="destinos.html">Destino</a></li>
+            </ul> </nav>
+    </header>
+
+    <div class="destino">
+        <br>
+        <h2>O que você procura?</h2>
+        <br>
+
+        <label class="destino1">Praia
+            <input type="checkbox" id="checkPraia" onchange=trocarDestino()>
+            <span class="checkmark"></span>
+        </label>
+
+        <label class="destino1">Montanha
+            <input type="checkbox" id="checkMontanha" onchange=trocarDestino()>
+            <span class="checkmark"></span>
+        </label>
+
+        <label class="destino1">Neve
+            <input type="checkbox" id="checkNeve" onchange=trocarDestino()>
+            <span class="checkmark"></span>
+        </label>
+
+    </div>
+
+    <div class="viagens">
+        <div class="card">
+            <div class="bg-blur"></div>
+
+            <img id="placeholder" src=" ">
+
+            <h3 id="lista"></h3>
+        </div>
+
+        <dl class="info">
+            <dt><b>Clima</b></dt>
+            <dd id="info-clima"></dd>
+            <br>
+            <hr>
+            <br>
+            <dt><b>Moeda</b></dt>
+            <dd id="info-moeda"></dd>
+            <br>
+            <hr>
+            <br>
+            <dt><b>Idioma Local</b></dt>
+            <dd id="info-idioma"></dd>
+            <br>
+            <hr>
+            <br>
+        </dl>
+    </div>
+    <br><br>
+    <br>
+
+    <div class="orcamentoFundo">
+    <div class="orcamento">
+            <br>
+            <h4><b>Solicite o seu orçamento</b></h4>
+
+            <form id="formulario">
+                <br>
+                <p><b>Nome Completo:</b></p>
+                <br>
+                <input type="text" id="name" placeholder="Ex: João Silva">
+                <br>
+                <br>
+                <p><b>E-mail de Contato</b></p>
+                <br>
+                <input type="text" id="email" placeholder="Ex: exemplo@email.com">
+                <br><br>
+                <p><b>Data Desejada</b></p>
+                <br>
+                <input type="date" id="data" placeholder="dd/mm/aaa">
+                <br><br>
+                <p><b>Detalhes da Viagem</b></p>
+                <br>
+                <input type="text" id="viagem" placeholder="Conte-nos sobre seus planos">
+                <br><br>
+                <button type="button" onclick=solicitacao()>Enviar Solicitação</button>
+                <br><br>
+            </form>
+    </div>
+    </div>
+
+</body>
+
+</html>

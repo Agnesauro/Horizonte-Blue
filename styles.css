@@ -1,0 +1,483 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+  background-color: #1f0250;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+
+.logo {
+  justify-content: center;
+}
+.logo h1 {
+  color: antiquewhite;
+  letter-spacing: 1.2px;
+}
+
+nav{
+  background-color: #1f0250;
+  display: flex;
+  padding-left: 830px;
+}
+
+nav ul{
+  list-style: none;
+  display: flex;
+  gap: 0rem;
+}
+
+nav ul li a {
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+    padding-left: 20px;
+
+}
+
+nav a:hover{
+  color:grey;
+}
+
+.logo h1{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.banner{
+  position: relative;
+  text-align: center;
+  color:white;
+  padding-top: 20px;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  position: relative;
+  border-radius: 8px;
+}
+
+.zoom{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s ease-out;
+  transform-origin: 0.1s;
+}
+.zoom:hover{
+  transform: scale(1.4);
+}
+
+.centered{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #ddd;
+  text-shadow: 2px 2px 4px #000000;
+  font-family: cursive;
+}
+
+.below{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+   color: #ddd;
+  text-shadow: 2px 2px 4px #000000;
+  font-family: cursive;
+}
+
+#servico {
+  padding-left: 5px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.servicos ul{
+  list-style: disc;
+  padding-left: 30px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.pagina{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background-color: #f5f5f2;
+  border-bottom: white solid 15px; 
+}
+
+.background {
+  background-color: #f5f5f2;
+}
+
+.pacotes{
+  font-family: sans-serif;
+  padding-left: 10px;
+}
+
+table {
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-style: italic;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+tr:nth-child(even){background-color: #f2f2f2;}
+
+tr:hover {background-color: #ddd;}
+
+th {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: left;
+  background-color: #1f0250;
+  color: white;
+}
+
+.rio{
+  display: flex;
+  justify-content: center;
+  align-content: center;
+}
+
+.divideo{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-shadow: #1f0250;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  border-bottom: 5px solid white;
+}
+
+
+.rodape{
+  background-color: #1f0250;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+footer{
+  color: white;
+  text-align: center;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.destino{
+  list-style: disc;
+  padding-left: 30px;
+  background-color: #f5f5f2;;
+  border-bottom: 10px solid white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-shadow: #1f0250;
+}
+
+.destino1{
+  display: block;
+  position: relative;
+  padding-left: 35px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  font-size: 22px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.checkmark{
+  padding-left: 60px;
+}
+
+#placeholder{
+  position: relative;
+  padding-left:80px;
+  width: 85%;
+  height: 300px;
+  overflow: hidden;
+  position: relative;
+  border-radius: 4px;
+  padding-top: 15px;
+  padding-right: 15px;
+}
+
+.viagens {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  text-shadow: #1f0250;
+}
+
+.viagens::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    background-image: url('https://forbes.com.br/wp-content/uploads/2024/01/Life_tendencias-de-viagem-2024-900x600.jpg'); 
+    background-size: cover;
+    background-position: center;
+    
+    filter: blur(8px); 
+    
+    brightness: 0.7; 
+  
+    z-index: -1; 
+    
+    transform: scale(1.1); 
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.15); 
+    backdrop-filter: blur(10px);           
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37); 
+    margin-bottom: 20px;
+}
+
+#lista{
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.info {
+    background: rgba(0, 0, 0, 0.5); 
+    color: white;                   
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+}
+
+.info dt b {
+    color: #4da3ff; 
+}
+
+.orcamento{
+  background-color: #1f0250;
+  text-align: center;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.orcamentoFundo {
+    background-color: #f0f2f5; 
+    padding: 50px 20px;        
+    display: flex;
+    justify-content: center;   
+    align-items: center;      
+}
+
+.orcamento {
+    background-color: #ffffff; 
+    width: 100%;
+    max-width: 500px;        
+    padding: 30px;
+    border-radius: 15px;    
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); 
+}
+
+#formulario input {
+    width: 100%;              
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;    
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #007bff; 
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3; 
+}
+
+h4 {
+    text-align: center;
+    color: #333;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.login{
+    position: fixed;  
+    top: 0;            
+    left: 0;           
+    width: 100%;        
+    height: 80px;       
+    
+    background-color: #1f0250; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;      
+
+    z-index: 1000;    
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+}
+
+.login h1{
+  color: antiquewhite;
+  letter-spacing: 1.2px;
+  text-align: justify;
+  padding-left: 700px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.corpo{
+   background-color: #1f0250; 
+    padding: 60px 80px;        
+    display: flex;
+    justify-content: center;   
+    align-items: center;  
+}
+
+#loginf{
+   background-color: #ffffff; 
+    width: 100%;
+    max-width: 500px;        
+    padding: 30px;
+    border-radius: 15px;    
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#loginf input{
+    width: 100%;              
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;  
+}
+
+.backgroundLogin {
+    background-image: url('https://www.liveviagens.com.br/wp-content/uploads/2023/08/Agencia-de-Viagem-Empresarial-Como-Funciona.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    min-height: 100vh;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* O fundo escuro que cobre tudo */
+.popup-sucesso {
+    display: none; /* Começa escondido */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8); 
+    z-index: 9999;
+    justify-content: center; 
+    align-items: center;   
+}
+
+.popup-conteudo {
+    background-color: white;
+    padding: 30px 50px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+.popup-conteudo p {
+    color: #333;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 0;
+}
+
+.cadastroHeader{
+   color: antiquewhite;
+  letter-spacing: 1.2px;
+  justify-content: center;
+  text-align: center;
+}
+
+.cadastro{
+   background-color: #ffffff; 
+    padding: 50px 80px;        
+    display: flex;
+    justify-content: center;   
+    align-items: center;  
+}
+
+#cadastrof{
+   background-color: #ffffff; 
+    width: 100%;
+    max-width: 500px;        
+    padding: 30px;
+    border-radius: 15px;    
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#cadastrof input{
+    width: 100%;              
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;  
+}
+
+.backgroundCadastro{
+  background-image: url('https://www.cvc.com.br/dicas-de-viagem/wp-content/uploads/2023/01/passo-a-passo-para-tirar-o-passaporte-1170x650.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    min-height: 100vh;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
